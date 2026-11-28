@@ -996,7 +996,7 @@ fn main() {
 }
 */
 
-
+/*
 struct Human {
     name: String,
     age: i32,
@@ -1020,3 +1020,31 @@ fn main() {
     Human1.gmail = String::from("a9emib@gmail.com");
     println!("{}", Human1.gmail);
 }
+*/
+
+/*
+fn main() {
+    let md = median(10, 20, 30);
+    println!("{md}");
+}
+
+fn median(a: i32, b: i32, c: i32) -> i32 {
+    if (a >= b && a <=c) || (a <= b && a >= c) {
+        a
+    } else if (b >= a && b <= c) || (b <= a && b >= c) {
+        b
+    } else {
+        c
+    }
+}
+*/
+
+/*
+fn main() {
+    for i in (0..=60).rev() {
+        println!("{i}");
+    }
+}
+*/
+
+
