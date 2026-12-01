@@ -721,6 +721,9 @@ fn main() {
     }
 }
 */
+fn main() {
+    prinln!("fff");
+}
 /*
 fn main() {
 'outer: for i in 1..=3 {
