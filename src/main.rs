@@ -721,9 +721,11 @@ fn main() {
     }
 }
 */
+/*
 fn main() {
     prinln!("fff");
 }
+*/
 /*
 fn main() {
 'outer: for i in 1..=3 {
@@ -1050,4 +1052,28 @@ fn main() {
 }
 */
 
+struct User {
+    name: String,
+    age: i32,
+    sex: String,
+    number: i32,
+}
 
+impl User {
+    fn new(name: &str, age: i32, sex: &str, number: i32) -> Self {
+        Self {name: name.to_string(), age, sex: sex.to_string(), number}
+    }
+
+    fn age(&mut self) {
+        if self.age >= 18 {
+            self.age *= 4;
+        }
+    }
+}
+
+fn main() {
+    let mut n = User::new("Adema", 22, "female", 45);
+    n.age();
+    println!("{:?}", n.age);
+    println!("{}", n.name);
+}
