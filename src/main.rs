@@ -1124,3 +1124,7 @@ fn cal(a: i32, b: i32) -> Result<i32, String> {
         Ok(a / b)
     }
 }
+
+fn hello() {
+    println!("hello");
+}
