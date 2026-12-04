@@ -1052,7 +1052,7 @@ fn main() {
 }
 */
 
-struct User {
+/*struct User {
     name: String,
     age: i32,
     sex: String,
@@ -1076,4 +1076,51 @@ fn main() {
     n.age();
     println!("{:?}", n.age);
     println!("{}", n.name);
+}
+*/
+struct Us {
+    name: String,
+    age: i32,
+    sex: String,
+    status: bool,
+}
+
+impl Us {
+    fn age(&mut self) {
+        self.age *= 2;
+    }
+    fn new(name: &str, age: i32, sex: &str, status: bool) -> Self {
+        Self {name: name.to_string(), age, sex: sex.to_string(), status}
+    }
+}
+fn main() {
+    let mut mass = [10, 20, 30 ,40 ,50 ,60];
+    let mut kor = ("azusagawosh", 19, true);
+    let mut map = HashMap::new();
+    map.insert("Ademi", 22);
+    let mut tot = 0;
+    for i in &mut mass {
+        println!("{}", i);
+        if *i == 30 {
+            tot += 10;
+        }
+    }
+    println!("{}", tot);
+    for (key, value) in &map {
+        println!("{}: {}", key, value);
+    }
+    let mut uss = Us::new("Adema", 22, "female", true);
+    uss.age();
+    println!("{}", uss.age);
+
+    let res = cal(10, 9).expect("ERRR");
+    println!("{}", res);
+}
+
+fn cal(a: i32, b: i32) -> Result<i32, String> {
+    if b == 0 {
+        Err(String::from("b is 0"))
+    } else {
+        Ok(a / b)
+    }
 }
